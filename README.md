@@ -181,7 +181,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
 <img src="https://img.shields.io/badge/LIVE-AUTO--UPDATED-238636?style=for-the-badge&logo=githubactions&logoColor=white" alt="Automatically updated with GitHub Actions">
 
 <!-- REPO_SUMMARY:START -->
-<sub><b>5</b> public repositories &nbsp;·&nbsp; <b>2</b> active in the last 14 days &nbsp;·&nbsp; Last push today</sub>
+<sub><b>5</b> public repositories &nbsp;·&nbsp; <b>2</b> active in the last 14 days &nbsp;·&nbsp; Last push yesterday</sub>
 <!-- REPO_SUMMARY:END -->
 
 
@@ -201,7 +201,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
   <h3>🚀 <a href="https://github.com/chandannmahatoo/vernacular-pedagogy">vernacular-pedagogy</a></h3>
   <p>An AI-powered multilingual education platform for classroom translation and mother tongue-based learning, supporting Hindi, Punjabi, and English…</p>
   <p><sub>Language not specified</sub></p>
-  <sub>🟢 Updated today</sub><br>
+  <sub>🟢 Updated yesterday</sub><br>
   <a href="https://github.com/chandannmahatoo/vernacular-pedagogy"><strong>Explore repository ↗</strong></a>
 </td>
 <td width="50%" valign="top">
@@ -233,7 +233,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
   <h3>🚀 <a href="https://github.com/chandannmahatoo/git-hooks-automation-suite">git-hooks-automation-suite</a></h3>
   <p>Git hooks are automated scripts that run at specific points during Git&#39;s workflow. They let you customize Git&#39;s behavior and enforce policies, run…</p>
   <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></p>
-  <sub>⚪ Updated 4 months ago</sub><br>
+  <sub>⚪ Updated 5 months ago</sub><br>
   <a href="https://github.com/chandannmahatoo/git-hooks-automation-suite"><strong>Explore repository ↗</strong></a>
 </td>
 <td width="50%"></td>
