@@ -44,7 +44,7 @@
 <img src="https://img.shields.io/badge/CURRENT%20STAGE-Q1%20OF%2012%20%7C%20FOUNDATIONS-164E63?style=flat-square" alt="Current stage Q1 of 12: Foundations">
 
 <!-- ROADMAP_PROGRESS:START -->
-<sub>Q1 of 12 · Foundations · Day 15 of 90</sub>
+<sub>Q1 of 12 · Foundations · Day 16 of 90</sub>
 <!-- ROADMAP_PROGRESS:END -->
 
 - Programming fundamentals with C++ and Python
@@ -224,7 +224,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
   <h3>🚀 <a href="https://github.com/chandannmahatoo/AI-Sentiment">AI-Sentiment</a></h3>
   <p>An independent project and engineering workspace.</p>
   <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></p>
-  <sub>🟢 Updated 13 days ago</sub><br>
+  <sub>🟢 Updated 2 weeks ago</sub><br>
   <a href="https://github.com/chandannmahatoo/AI-Sentiment"><strong>Explore repository ↗</strong></a>
 </td>
 </tr>
