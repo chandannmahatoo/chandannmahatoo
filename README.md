@@ -181,7 +181,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
 <img src="https://img.shields.io/badge/LIVE-AUTO--UPDATED-238636?style=for-the-badge&logo=githubactions&logoColor=white" alt="Automatically updated with GitHub Actions">
 
 <!-- REPO_SUMMARY:START -->
-<sub><b>7</b> public repositories &nbsp;·&nbsp; <b>4</b> active in the last 14 days &nbsp;·&nbsp; Last push today</sub>
+<sub><b>7</b> public repositories &nbsp;·&nbsp; <b>4</b> active in the last 14 days &nbsp;·&nbsp; Last push yesterday</sub>
 <!-- REPO_SUMMARY:END -->
 
 
@@ -201,14 +201,14 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
   <h3>🚀 <a href="https://github.com/chandannmahatoo/DSA-Toolkit">DSA-Toolkit</a></h3>
   <p>A comprehensive Data Structures and Algorithms toolkit featuring implementations in C++ and Python, concept explanations, complexity analysis,…</p>
   <p><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"></p>
-  <sub>🟢 Updated today</sub><br>
+  <sub>🟢 Updated yesterday</sub><br>
   <a href="https://github.com/chandannmahatoo/DSA-Toolkit"><strong>Explore repository ↗</strong></a>
 </td>
 <td width="50%" valign="top">
   <h3>🚀 <a href="https://github.com/chandannmahatoo/CPP">CPP</a></h3>
   <p>My C++ learning journey: small projects, OOP exercises, and modern C++ feature experiments.</p>
   <p><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"></p>
-  <sub>🟢 Updated 3 days ago</sub><br>
+  <sub>🟢 Updated 4 days ago</sub><br>
   <a href="https://github.com/chandannmahatoo/CPP"><strong>Explore repository ↗</strong></a>
 </td>
 </tr>
@@ -217,7 +217,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
   <h3>🚀 <a href="https://github.com/chandannmahatoo/vernacular-pedagogy">vernacular-pedagogy</a></h3>
   <p>An AI-powered multilingual education platform for classroom translation and mother tongue-based learning, supporting Hindi, Punjabi, and English…</p>
   <p><sub>Language not specified</sub></p>
-  <sub>🟢 Updated 8 days ago</sub><br>
+  <sub>🟢 Updated 9 days ago</sub><br>
   <a href="https://github.com/chandannmahatoo/vernacular-pedagogy"><strong>Explore repository ↗</strong></a>
 </td>
 <td width="50%" valign="top">
@@ -259,9 +259,9 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
 <sub>A live snapshot of my latest repository commits and development progress.</sub>
 
 <!-- RECENT_COMMITS:START -->
-- **<a href="https://github.com/chandannmahatoo/DSA-Toolkit">DSA-Toolkit</a>** · <a href="https://github.com/chandannmahatoo/DSA-Toolkit/commit/6746b71709fe52649dcfc779888c419da9579eb3"><code>6746b71</code></a><br>  Day 5: Binary Search Tree Operations <sub>· 🕒 today</sub>
+- **<a href="https://github.com/chandannmahatoo/DSA-Toolkit">DSA-Toolkit</a>** · <a href="https://github.com/chandannmahatoo/DSA-Toolkit/commit/6746b71709fe52649dcfc779888c419da9579eb3"><code>6746b71</code></a><br>  Day 5: Binary Search Tree Operations <sub>· 🕒 yesterday</sub>
 
-- **<a href="https://github.com/chandannmahatoo/CPP">CPP</a>** · <a href="https://github.com/chandannmahatoo/CPP/commit/8bf4246de28ec6b0d5cf2940ca4bd6947fc3968e"><code>8bf4246</code></a><br>  Day 2: Const and Pointers Combinations <sub>· 🕒 3 days ago</sub>
+- **<a href="https://github.com/chandannmahatoo/CPP">CPP</a>** · <a href="https://github.com/chandannmahatoo/CPP/commit/8bf4246de28ec6b0d5cf2940ca4bd6947fc3968e"><code>8bf4246</code></a><br>  Day 2: Const and Pointers Combinations <sub>· 🕒 4 days ago</sub>
 <!-- RECENT_COMMITS:END -->
 
 <div align="center">
