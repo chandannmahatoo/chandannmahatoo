@@ -181,7 +181,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
 <img src="https://img.shields.io/badge/LIVE-AUTO--UPDATED-238636?style=for-the-badge&logo=githubactions&logoColor=white" alt="Automatically updated with GitHub Actions">
 
 <!-- REPO_SUMMARY:START -->
-<sub><b>7</b> public repositories &nbsp;·&nbsp; <b>2</b> active in the last 14 days &nbsp;·&nbsp; Last push 11 days ago</sub>
+<sub><b>7</b> public repositories &nbsp;·&nbsp; <b>1</b> active in the last 14 days &nbsp;·&nbsp; Last push 11 days ago</sub>
 <!-- REPO_SUMMARY:END -->
 
 
@@ -208,7 +208,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
   <h3>🚀 <a href="https://github.com/chandannmahatoo/CPP">CPP</a></h3>
   <p>My C++ learning journey: small projects, OOP exercises, and modern C++ feature experiments.</p>
   <p><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"></p>
-  <sub>🟢 Updated 2 weeks ago</sub><br>
+  <sub>🟡 Updated 2 weeks ago</sub><br>
   <a href="https://github.com/chandannmahatoo/CPP"><strong>Explore repository ↗</strong></a>
 </td>
 </tr>
