@@ -44,7 +44,7 @@
 <img src="https://img.shields.io/badge/CURRENT%20STAGE-Q1%20OF%2012%20%7C%20FOUNDATIONS-164E63?style=flat-square" alt="Current stage Q1 of 12: Foundations">
 
 <!-- ROADMAP_PROGRESS:START -->
-<sub>Q1 of 12 · Foundations · Day 27 of 90</sub>
+<sub>Q1 of 12 · Foundations · Day 28 of 90</sub>
 <!-- ROADMAP_PROGRESS:END -->
 
 - Programming fundamentals with C++ and Python
@@ -217,7 +217,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
   <h3>🚀 <a href="https://github.com/chandannmahatoo/vernacular-pedagogy">vernacular-pedagogy</a></h3>
   <p>An AI-powered multilingual education platform for classroom translation and mother tongue-based learning, supporting Hindi, Punjabi, and English…</p>
   <p><sub>Language not specified</sub></p>
-  <sub>🟡 Updated 2 weeks ago</sub><br>
+  <sub>🟡 Updated 3 weeks ago</sub><br>
   <a href="https://github.com/chandannmahatoo/vernacular-pedagogy"><strong>Explore repository ↗</strong></a>
 </td>
 <td width="50%" valign="top">
