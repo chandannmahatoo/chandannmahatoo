@@ -44,7 +44,7 @@
 <img src="https://img.shields.io/badge/CURRENT%20STAGE-Q1%20OF%2012%20%7C%20FOUNDATIONS-164E63?style=flat-square" alt="Current stage Q1 of 12: Foundations">
 
 <!-- ROADMAP_PROGRESS:START -->
-<sub>Q1 of 12 · Foundations · Day 32 of 90</sub>
+<sub>Q1 of 12 · Foundations · Day 33 of 90</sub>
 <!-- ROADMAP_PROGRESS:END -->
 
 - Programming fundamentals with C++ and Python
@@ -208,7 +208,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
   <h3>🚀 <a href="https://github.com/chandannmahatoo/CPP">CPP</a></h3>
   <p>My C++ learning journey: small projects, OOP exercises, and modern C++ feature experiments.</p>
   <p><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"></p>
-  <sub>🟡 Updated 2 weeks ago</sub><br>
+  <sub>🟡 Updated 3 weeks ago</sub><br>
   <a href="https://github.com/chandannmahatoo/CPP"><strong>Explore repository ↗</strong></a>
 </td>
 </tr>
@@ -261,7 +261,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
 <!-- RECENT_COMMITS:START -->
 - **<a href="https://github.com/chandannmahatoo/DSA-Toolkit">DSA-Toolkit</a>** · <a href="https://github.com/chandannmahatoo/DSA-Toolkit/commit/6746b71709fe52649dcfc779888c419da9579eb3"><code>6746b71</code></a><br>  Day 5: Binary Search Tree Operations <sub>· 🕒 2 weeks ago</sub>
 
-- **<a href="https://github.com/chandannmahatoo/CPP">CPP</a>** · <a href="https://github.com/chandannmahatoo/CPP/commit/8bf4246de28ec6b0d5cf2940ca4bd6947fc3968e"><code>8bf4246</code></a><br>  Day 2: Const and Pointers Combinations <sub>· 🕒 2 weeks ago</sub>
+- **<a href="https://github.com/chandannmahatoo/CPP">CPP</a>** · <a href="https://github.com/chandannmahatoo/CPP/commit/8bf4246de28ec6b0d5cf2940ca4bd6947fc3968e"><code>8bf4246</code></a><br>  Day 2: Const and Pointers Combinations <sub>· 🕒 3 weeks ago</sub>
 <!-- RECENT_COMMITS:END -->
 
 <div align="center">
