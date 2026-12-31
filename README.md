@@ -44,7 +44,7 @@
 <img src="https://img.shields.io/badge/CURRENT%20STAGE-Q1%20OF%2012%20%7C%20FOUNDATIONS-164E63?style=flat-square" alt="Current stage Q1 of 12: Foundations">
 
 <!-- ROADMAP_PROGRESS:START -->
-<sub>Q1 of 12 · Foundations · Day 40 of 90</sub>
+<sub>Q1 of 12 · Foundations · Day 41 of 90</sub>
 <!-- ROADMAP_PROGRESS:END -->
 
 - Programming fundamentals with C++ and Python
@@ -240,7 +240,7 @@ A SIH 2026 project exploring AI-assisted multilingual translation for mother-ton
   <h3>🚀 <a href="https://github.com/chandannmahatoo/chandan-portfolio">chandan-portfolio</a></h3>
   <p>An independent project and engineering workspace.</p>
   <p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></p>
-  <sub>⚪ Updated 3 months ago</sub><br>
+  <sub>⚪ Updated 4 months ago</sub><br>
   <a href="https://github.com/chandannmahatoo/chandan-portfolio"><strong>Explore repository ↗</strong></a>
 </td>
 </tr>
